@@ -1,4 +1,4 @@
-// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine - all rights reserved
+// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine
 
 #include <iostream>
 #include <string>

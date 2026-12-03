@@ -122,3 +122,9 @@ loglevel, which is represented by a string of the format`<LOG_LEVEL>`.
 
 The recording software expects ethernet cameras and will attempt to use an MTU value of 9000 (most systems default to 1500). To adjust this value, you can run this command (adjusting "Wired connection 1" to the ethernet port connected to the camera):
 `sudo nmcli c modify "Wired connection 1" ethernet.mtu 9000`
+
+## License
+
+Copyright (c) 2019-2026 The Jackson Laboratory.
+
+The JABS recording client is released under the [MIT License](LICENSE).
