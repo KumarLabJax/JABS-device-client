@@ -1,4 +1,4 @@
-// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine - all rights reserved
+// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine
 
 #ifndef CAMERA_CONTROLLER_H
 #define CAMERA_CONTROLLER_H

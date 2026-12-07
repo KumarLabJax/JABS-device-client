@@ -10,7 +10,7 @@
  * @author glen.beane@jax.org
  */
 
-// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine - all rights reserved
+// Copyright 2019, The Jackson Laboratory, Bar Harbor, Maine
 
 #include <algorithm>
 #include <atomic>
